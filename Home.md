@@ -24,7 +24,7 @@ https://docs.docker.com/engine/install/debian/
 
 `sudo chmod -R 777 /home/$USER/peviitor`
 
-`docker run --name solr-container --network mynetwork --ip 172.18.0.10 -d -p 8983:8983  -v /home/$USER/peviitor/solr/core/data:/var/solr/data solr:latest`
+`docker run --name solr-container --restart=unless-stopped --network mynetwork --ip 172.18.0.10 -d -p 8983:8983  -v /home/$USER/peviitor/solr/core/data:/var/solr/data solr:latest`
 
 
 
