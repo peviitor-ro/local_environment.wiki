@@ -24,3 +24,7 @@ docker run --name apache-container --network mynetwork --ip 172.18.0.11 -d -p 80
 
 sudo chmod -R 777 /home/$USER/peviitor
 docker run --name solr-container --network mynetwork --ip 172.18.0.10 -d -p 8983:8983  -v /home/$USER/peviitor/solr/core/data:/var/solr/data solr:latest
+
+
+
+docker run --name solr-curl-container --network mynetwork --ip 172.18.0.14 --rm alexstefan1702/solr-curl-update
