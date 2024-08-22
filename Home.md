@@ -8,3 +8,4 @@ https://docs.docker.com/engine/install/debian/
 `docker network create --subnet=172.18.0.0/16 mynetwork`
 
 `git clone https://github.com/peviitor-ro/search-engine.git /home/$USER/peviitor/search-engine`
+`cd /home/$USER/peviitor/search-engine`
