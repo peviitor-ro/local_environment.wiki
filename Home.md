@@ -10,3 +10,6 @@ https://docs.docker.com/engine/install/debian/
 `git clone https://github.com/peviitor-ro/search-engine.git /home/$USER/peviitor/search-engine`
 
 `cd /home/$USER/peviitor/search-engine`
+
+docker build -t fe:latest .
+
