@@ -11,5 +11,7 @@ https://docs.docker.com/engine/install/debian/
 
 `cd /home/$USER/peviitor/search-engine`
 
-docker build -t fe:latest .
+`docker build -t fe:latest .`
+
+`docker run --name deploy_fe --network mynetwork --ip 172.18.0.13 --rm  -v /home/$USER/peviitor/build:/app/build fe:latest npm run build:local`
 
