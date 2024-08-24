@@ -24,6 +24,8 @@ https://docs.docker.com/engine/install/debian/
 
 `sudo chmod -R 777 /home/$USER/peviitor`
 
+`git clone https://github.com/peviitor-ro/solr.git /home/$USER/peviitor/solr`
+
 `docker run --name solr-container --restart=unless-stopped --network mynetwork --ip 172.18.0.10 -d -p 8983:8983  -v /home/$USER/peviitor/solr/core/data:/var/solr/data solr:latest`
 
 
