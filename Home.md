@@ -20,7 +20,7 @@ https://docs.docker.com/engine/install/debian/
 
 `cp -r /home/$USER/peviitor/api /home/$USER/peviitor/build`
 
-`docker run --name apache-container --network mynetwork --ip 172.18.0.11 -d -p 8080:80 -v /home/$USER/peviitor/build:/var/www/html sebiboga/php-apache:arm64`
+`docker run --name apache-container --restart=unless-stopped --network mynetwork --ip 172.18.0.11 -d -p 8080:80 -v /home/$USER/peviitor/build:/var/www/html sebiboga/php-apache:arm64`
 
 `sudo chmod -R 777 /home/$USER/peviitor`
 
