@@ -7,8 +7,8 @@ Welcome to the local_environment wiki!
 
 
 
-   ```export SOLR_USER=""`
-      `export SOLR_PASS=""```
+      export SOLR_USER=""
+      export SOLR_PASS=""
 
 
 Docker for Raspberry PI:
