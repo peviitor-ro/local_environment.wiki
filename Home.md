@@ -1,8 +1,8 @@
 Welcome to the local_environment wiki!
 
 
- ask somebody what is the SOLR_USER and SOLR_PASS
- then
+> ask somebody what is the SOLR_USER and SOLR_PASS
+>  then
 
 
 
